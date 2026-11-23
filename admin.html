@@ -444,6 +444,10 @@
           <label class="form-label">인스타그램 링크</label>
           <input type="url" class="form-input" id="instagramUrl" placeholder="https://instagram.com/..." />
         </div>
+        <div class="form-group">
+          <label class="form-label">오늘의집 링크</label>
+          <input type="url" class="form-input" id="ohouUrl" placeholder="https://store.ohou.se/..." />
+        </div>
       </div>
     </section>
 
@@ -816,6 +820,7 @@ function fillForms() {
   document.getElementById('tagline').value      = s.tagline      || '';
   document.getElementById('naverStoreUrl').value= s.naverStoreUrl|| '';
   document.getElementById('instagramUrl').value = s.instagramUrl || '';
+  document.getElementById('ohouUrl').value      = s.ohouUrl      || '';
 
   const f = appData.footer;
   document.getElementById('fVisible').checked = f.visible !== false;
@@ -846,6 +851,7 @@ async function saveAll() {
     tagline:       document.getElementById('tagline').value,
     naverStoreUrl: document.getElementById('naverStoreUrl').value.trim(),
     instagramUrl:  document.getElementById('instagramUrl').value.trim(),
+    ohouUrl:       document.getElementById('ohouUrl').value.trim(),
     gridColsDesktop: appData.settings?.gridColsDesktop || 3,
     gridColsMobile:  appData.settings?.gridColsMobile  || 2,
   };
