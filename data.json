@@ -5,6 +5,7 @@
     "tagline": "불필요한 봉제선 없이,\n살림에 필요한 것들을 만들어요",
     "naverStoreUrl": "https://smartstore.naver.com/wovenoven",
     "instagramUrl": "https://instagram.com/wovenoven.kr",
+    "ohouUrl": "https://store.ohou.se/brands/105901?categoryId=18000000",
     "gridColsDesktop": 3,
     "gridColsMobile": 2
   },
@@ -18,6 +19,14 @@
     "businessNumber": "661-19-02348"
   },
   "products": [
+    {
+      "id": 1795708812345,
+      "name": "가림막 커튼 빈티지체크",
+      "englishName": "Half Curtain(vintage check)",
+      "naverUrl": "",
+      "description": "",
+      "customOrder": false
+    },
     {
       "id": 1787545963818,
       "name": "하트 무드등 딥네이비",
@@ -118,7 +127,7 @@
       "id": 1782968502854,
       "naverUrl": "https://smartstore.naver.com/wovenoven/products/13635247963",
       "name": "하트 무드등 화이트",
-      "englishName": "Heart Mood Light(withe)",
+      "englishName": "Heart Mood Light(white)",
       "description": "",
       "customOrder": false
     },
@@ -182,7 +191,7 @@
       "id": 1782968502855,
       "naverUrl": "https://smartstore.naver.com/wovenoven/products/13635247963",
       "name": "하트 수유등 화이트",
-      "englishName": "Heart Mood Light.(withe)",
+      "englishName": "Heart Mood Light.(white)",
       "description": "",
       "customOrder": false
     },
