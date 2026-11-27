@@ -73,8 +73,10 @@
       <a href="/" class="logo" id="sLogoText"></a>
     </div>
     <nav class="sidebar-nav">
-      <a href="#product" id="sNavProduct" class="nav-active">제품</a>
+      <a href="#story" id="sNavStory">우븐오븐 이야기</a>
+      <a href="#product" id="sNavProduct" class="nav-active">상품</a>
       <a href="#custom" id="sNavCurtain">맞춤커튼 주문제작</a>
+      <a href="#install" id="sNavInstall">쉽게 설치하기</a>
       <a href="#" target="_blank" rel="noopener" id="sNavNaver">네이버스토어</a>
       <a href="#" target="_blank" rel="noopener" id="sNavOhou">오늘의집</a>
       <a href="#" target="_blank" rel="noopener" id="sNavInsta">인스타그램</a>
@@ -106,8 +108,10 @@
     </button>
   </header>
   <nav class="mobile-nav" id="mobileNav">
-    <a href="#product" id="mNavProduct" class="nav-active">제품</a>
+    <a href="#story" id="mNavStory">우븐오븐 이야기</a>
+    <a href="#product" id="mNavProduct" class="nav-active">상품</a>
     <a href="#custom" id="mNavCurtain">맞춤커튼 주문제작</a>
+    <a href="#install" id="mNavInstall">쉽게 설치하기</a>
     <a href="#" target="_blank" rel="noopener" id="mNavNaver">네이버스토어</a>
     <a href="#" target="_blank" rel="noopener" id="mNavOhou">오늘의집</a>
     <a href="#" target="_blank" rel="noopener" id="mNavInsta">인스타그램</a>
@@ -116,6 +120,12 @@
   <!-- ========== MAIN ========== -->
   <main class="main" id="products">
     <div class="mobile-tagline" id="mTagline"></div>
+    <div id="storyView" style="display:none">
+      <div class="info-page" id="storyContent"></div>
+    </div>
+    <div id="installView" style="display:none">
+      <div class="info-page" id="installContent"></div>
+    </div>
     <div id="productView">
       <div class="grid" id="productGrid"></div>
     </div>
@@ -430,19 +440,25 @@
     //  Hash 기반 라우팅
     // ═══════════════════════════════════════════════
     function getSection() {
-      return window.location.hash === '#custom' ? 'curtain' : 'product';
+      const h = window.location.hash;
+      if (h === '#custom')   return 'curtain';
+      if (h === '#story')    return 'story';
+      if (h === '#install')  return 'install';
+      return 'product';
     }
 
     function showSection(name) {
-      document.getElementById('productView').style.display  = name === 'product' ? '' : 'none';
-      document.getElementById('curtainView').style.display  = name === 'curtain' ? '' : 'none';
-      ['sNavProduct','mNavProduct'].forEach(id => {
-        const el = document.getElementById(id);
-        if (el) el.classList.toggle('nav-active', name === 'product');
-      });
-      ['sNavCurtain','mNavCurtain'].forEach(id => {
-        const el = document.getElementById(id);
-        if (el) el.classList.toggle('nav-active', name === 'curtain');
+      document.getElementById('productView').style.display  = name === 'product'  ? '' : 'none';
+      document.getElementById('curtainView').style.display  = name === 'curtain'  ? '' : 'none';
+      document.getElementById('storyView').style.display    = name === 'story'    ? '' : 'none';
+      document.getElementById('installView').style.display  = name === 'install'  ? '' : 'none';
+      [['sNavProduct','mNavProduct','product'],
+       ['sNavCurtain','mNavCurtain','curtain'],
+       ['sNavStory',  'mNavStory',  'story'],
+       ['sNavInstall','mNavInstall','install']].forEach(([s, m, n]) => {
+        const se = document.getElementById(s), me = document.getElementById(m);
+        if (se) se.classList.toggle('nav-active', name === n);
+        if (me) me.classList.toggle('nav-active', name === n);
       });
     }
 

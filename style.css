@@ -395,6 +395,17 @@ body {
 }
 
 /* ══════════════════════════════════════
+   INFO PAGE SECTIONS (story / install)
+══════════════════════════════════════ */
+.info-page {
+  padding: 40px 0;
+  max-width: 640px;
+  font-size: 14px;
+  line-height: 1.8;
+  color: var(--text, #222);
+}
+
+/* ══════════════════════════════════════
    CURTAIN ORDER PAGE SECTION
 ══════════════════════════════════════ */
 .co-page {
