@@ -405,6 +405,29 @@ body {
   color: var(--text, #222);
 }
 
+.install-page {
+  display: flex;
+  flex-direction: row;
+  gap: 24px;
+  padding: 40px 0;
+}
+
+.install-img {
+  width: 50%;
+  display: block;
+}
+
+@media (max-width: 768px) {
+  .install-page {
+    flex-direction: column;
+    gap: 16px;
+    padding: 24px 0;
+  }
+  .install-img {
+    width: 100%;
+  }
+}
+
 /* ══════════════════════════════════════
    CURTAIN ORDER PAGE SECTION
 ══════════════════════════════════════ */
