@@ -408,12 +408,15 @@ body {
 .install-page {
   display: flex;
   flex-direction: row;
+  align-items: flex-start;
   gap: 24px;
   padding: 40px 0;
 }
 
 .install-img {
-  width: 50%;
+  flex: 1;
+  min-width: 0;
+  width: 0;
   display: block;
 }
 
@@ -424,6 +427,7 @@ body {
     padding: 24px 0;
   }
   .install-img {
+    flex: none;
     width: 100%;
   }
 }
